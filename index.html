@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Félix Tornatore website</title>
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body data-mode="density">
+
+    <div class="noise"></div>
+
+    <header class="navbar_top">
+        <nav>
+            <a href="#research">RESEARCH</a>
+            <a href="#" id="publicationsBtn">PUBLICATIONS</a>
+            <a href="#codes">CODES</a>
+        </nav>
+    </header>
+
+    <!-- VISUALIZATION MODE SELECTOR -->
+    <div class="visualization-selector">
+        <button id="modeToggle" class="mode-toggle" type="button"
+                aria-haspopup="true" aria-expanded="false"
+                aria-controls="modeMenu">
+            <span id="currentMode">GAS DENSITY</span>
+            <span class="mode-arrow" aria-hidden="true">⌄</span>
+        </button>
+
+        <div id="modeMenu" class="mode-menu" aria-label="Visualization mode">
+            <button class="mode-option active" type="button"
+                    data-mode="density" aria-pressed="true">
+                GAS DENSITY
+            </button>
+            <button class="mode-option" type="button"
+                    data-mode="temperature" aria-pressed="false">
+                GAS TEMPERATURE
+            </button>
+            <button class="mode-option" type="button"
+                    data-mode="pressure" aria-pressed="false">
+                GAS PRESSURE
+            </button>
+        </div>
+    </div>
+
+    <section class="hero">
+
+        <div class="hero-text-container">
+
+            <div class="hero-copy active" id="homeContent">
+
+                <h1>Félix Tornatore</h1>
+
+                <p>
+                    Hello! I am a
+                    <span class="highlight-phd">PhD candidate in numerical cosmology</span>, <br>
+                    working in the
+
+                    <a class="lux"
+                       href="https://lux.observatoiredeparis.psl.eu/"
+                       target="_blank"
+                       rel="noopener noreferrer">LUX</a>
+
+                    at the
+
+                    <a class="obspm"
+                       href="https://observatoiredeparis.psl.eu/"
+                       target="_blank"
+                       rel="noopener noreferrer">Observatoire de Paris</a>
+
+                    <br><br><br>
+
+                    I am developing
+                    <span class="highlight-simu">simulations of galaxy clusters</span> <br>
+                    in alternative dark energy models.
+
+                    <br><br>
+
+                    I am also the developer of
+                    <span class="highlight-lasso">LASSO, <br>
+                    a fast and portable halo finder.</span>
+
+                    <br><br><br>
+
+                    I am interested in how both the cosmological <br>
+                    model and the astrophysics processes shape <br>
+                    the properties of galaxy clusters.
+                </p>
+            </div>
+
+            <div class="hero-copy" id="publicationsContent">
+
+                <h2 class="Preprints">Pre-prints:</h2>
+
+                <div class="publications-list">
+
+                    <article class="publication">
+
+                        <p class="publication-authors">
+                            [1] <span class="author-highlight">F. Tornatore</span>,
+                            PS. Corasaniti, A. M. C. Le Brun, Y. Dubois
+                        </p>
+
+                        <p class="publication-title">
+                            ADELINE simulations. I. The impact of dark energy on the
+                            properties of massive galaxy clusters – wCDM model
+                            dependence &amp; baryonic feedback processes
+                        </p>
+
+                        <p class="publication-details">
+                            arXiv preprint, 2026
+                            <a class="publication-link"
+                               href="https://arxiv.org/abs/2612.26889"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                arXiv:2612.26889 ↗
+                            </a>
+                        </p>
+
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="hero-copy" id="contactContent">
+                <p>
+                    You can email me at:
+                    <br><br>
+                    <a href="mailto:felix.tornatore@obspm.fr">
+                        felix.tornatore@obspm.fr
+                    </a>
+                    <br><br>
+                </p>
+            </div>
+
+        </div>
+
+        <video id="heroVideo" class="hero-video"
+               autoplay muted loop playsinline>
+            <source src="videos/main_page_video_density.mp4" type="video/mp4"/>
+        </video>
+
+        <p class="hero-press_space">
+            <b>Press SPACE to pause/play</b>
+        </p>
+
+    </section>
+
+    <header class="navbar_bottom">
+        <nav>
+            <a href="#Gallery">GALLERY</a>
+            <a href="#" id="contactBtn">CONTACT</a>
+            <button id="cvBtn" class="nav-cv" type="button">CV</button>
+        </nav>
+    </header>
+
+    <div id="cvModal" class="cv-modal">
+        <div class="cv-modal-content">
+            <iframe src="cv/CV_Tornatore.pdf" title="my_cv"></iframe>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>© 2026 Félix Tornatore. The development of this website has been AI assisted using ChatGPT-6</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
